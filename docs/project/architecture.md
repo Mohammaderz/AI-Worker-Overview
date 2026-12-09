@@ -1,28 +1,28 @@
-# Architecture
+<h1 align="center">Architecture</h1>
 
-[Overview](../../README.md) / [Status](status.md) / [Roadmap](roadmap.md)
+<p align="center"><a href="../../README.md">Overview</a> · <a href="status.md">Progress</a> · <a href="roadmap.md">Roadmap</a></p>
 
-## Target design
+AI-Worker is designed to retain control of the task, permissions, resources and evidence while interchangeable execution routes perform the work.
 
-![Conceptual AI-Worker workflow](assets/workflow.svg)
+<p align="center"><img src="assets/workflow.svg" width="440" alt="Proposed four-step workflow with independent verification and bounded correction."></p>
 
-The intended architecture separates mission control, eligible execution routes and independent validation. The core retains ownership of policy, state, resources and acceptance decisions.
+<h2 align="center">Target components</h2>
 
-| Layer | Responsibility |
+| Component | Responsibility |
 | --- | --- |
-| Mission intake | Define the goal, scope, acceptance criteria and applicable permissions. |
-| Independent core | Manage state, policy, evidence and resource constraints. |
-| Capability registry and routing | Filter eligible routes before comparing quality, time and cost. |
-| Execution adapters | Translate internal contracts to authorized local engines, APIs or tools. |
-| Independent validation | Check actual artifacts, scope, relevant tests and evidence. |
-| Delivery and recovery | Preserve valid work, expose limitations and support safe continuation. |
+| Task intake | Define the goal, scope and acceptance criteria. |
+| Independent core | Manage state, authorization, evidence and resource limits. |
+| Routing | Compare only eligible routes by quality, time and cost. |
+| Execution adapters | Connect authorized models, agents and tools. |
+| Validation | Independently review artifacts, relevant tests and evidence. |
+| Delivery and recovery | Deliver checked work, report unresolved issues and preserve valid progress. |
 
-## Boundaries
+<h2 align="center">Execution boundaries</h2>
 
-- External services are replaceable execution routes, not owners of the core.
-- Model identity, runtime identity and authorization remain separate.
-- A simulated test does not establish live execution.
-- A changed implementation does not automatically inherit earlier acceptance.
-- A failed or unauthorized operation must stop safely or use an explicitly eligible route.
+- The core retains control of authorization; adapters cannot grant themselves permission.
+- Model identity, runtime identity and authorization remain distinct.
+- Ineligible routes cannot be selected simply because they are cheaper or faster.
+- Failed checks trigger bounded correction or a safe stop, not an unconditional success.
+- Simulated results do not establish live execution; changes do not automatically inherit earlier acceptance.
 
-This is a target design, not a claim of complete implementation or verified production capability. See the [status summary](status.md) for current maturity.
+This describes the target architecture, not a claim of complete implementation. See [engineering progress](status.md) for the current boundaries.

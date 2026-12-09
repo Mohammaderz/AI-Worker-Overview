@@ -1,46 +1,52 @@
-# AI-Worker
+<h1 align="center">AI-Worker</h1>
 
-**Independent AI execution for verifiable software work.**
+<p align="center"><strong>One task. The right AI. A result you can verify.</strong></p>
 
-AI-Worker is an engineering project building a foundation for AI-assisted work that is independent of any single model or provider. Its first focus is software engineering: turn a request into a scoped change, validate the result, and deliver work that can be inspected and used.
+<p align="center">An independent AI platform in development, designed to turn your requests into checked deliverables. Software engineering comes first.</p>
 
-[Architecture](docs/project/architecture.md) / [Engineering status](docs/project/status.md) / [Roadmap](docs/project/roadmap.md)
+<p align="center"><strong>In development</strong> · Public overview · No public product release</p>
 
-> **In development.** Infrastructure qualification is in progress. AI-Worker is not a released product or production service.
+<p align="center"><a href="docs/project/architecture.md">Architecture</a> &nbsp;·&nbsp; <a href="docs/project/status.md">Progress</a> &nbsp;·&nbsp; <a href="docs/project/roadmap.md">Roadmap</a></p>
 
-## Design principles
+<p align="center"><img src="docs/project/assets/workflow.svg" width="440" alt="Proposed workflow: define the task, plan with an independent core, execute using eligible AI models and tools, then independently verify or revise."></p>
 
-| Principle | Objective |
+<h2 align="center">Give AI a task, not just a prompt.</h2>
+
+> Fix a failing login test without changing the public API.
+
+In the intended workflow, AI-Worker would inspect the relevant code, choose an eligible model, propose a patch, run the necessary tests and request independent review. You would receive the proposed change, evidence of what was tested and any unresolved issues.
+
+*Illustrative example of the target experience, not a live demo.*
+
+<h2 align="center">Why AI-Worker?</h2>
+
+The goal is not another chat interface. The measure of success is a checked deliverable, not just a generated answer.
+
+| Principle | What it is designed to mean |
 | --- | --- |
-| Independence | Allow compatible models and providers to be replaced without redesigning the core. |
-| Control | Keep permissions, external actions and spending within explicit authorization. |
-| Evidence | Connect results to versioned artifacts, tests and independent review. |
-| Efficiency | Compare eligible execution routes by quality, resources, time and total cost. |
+| Model independence | Choose eligible AI models and providers without relying on one. |
+| Controlled execution | Respect permissions, data boundaries and resource limits. |
+| Cost awareness | Compare eligible routes by quality, time and total cost. |
+| Independent verification | Check the work, revise within limits or stop safely. |
 
-![Conceptual AI-Worker workflow](docs/project/assets/workflow.svg)
+<h2 align="center">Engineering progress</h2>
 
-The target design separates mission state and policy from execution adapters. Validation is independent of the model that proposes a change. Advanced routing and multi-agent coordination remain future engineering milestones.
+<p align="center"><strong>A and B accepted internally · C in progress</strong></p>
 
-## Engineering progress
-
-| Milestone | Reported status |
+| Stage | Status |
 | --- | --- |
-| Secure foundation | Accepted internally |
-| Reference execution infrastructure | Accepted internally, with recorded conditions |
-| Model qualification | In progress |
-| Routing and resource economics | Parked; operational acceptance pending |
-| Multi-agent coordination | Not started |
+| A · Secure foundation | Internally accepted |
+| B · Reference execution | Internally accepted, with recorded conditions |
+| C · Model qualification | In progress |
+| D · Routing and resource economics | Parked; not accepted |
+| E · Multi-agent coordination | Not started |
 
-The qualification program targets 17 selected model and model-family candidates. These are evaluation targets, not verified production integrations.
+The evaluation program targets 17 selected model and model-family candidates, not 17 verified production integrations. Product development follows acceptance of all required infrastructure stages and supplementary checks.
 
-See [engineering status](docs/project/status.md) for current boundaries and the [roadmap](docs/project/roadmap.md) for the planned sequence.
+<p align="center"><a href="docs/project/status.md">Engineering progress</a> &nbsp;·&nbsp; <a href="docs/project/roadmap.md">What's next</a></p>
 
-## Availability
+<h2 align="center">Follow the build</h2>
 
-A reproducible public installation for the developing system has not been verified. This overview explains the engineering direction; it does not advertise an installation command, demo or release that is not available.
+<p align="center">Star to bookmark the project. Watch for public milestone updates.</p>
 
-The software engineering experience is planned after all required infrastructure stages and supplementary acceptance checks are complete. Other specialist capabilities are later extensions, subject to qualification and authorization.
-
-## Project boundaries
-
-Public contribution and licensing arrangements have not been established. No commercial availability, performance superiority, guaranteed outcome or production-readiness claim is made.
+The engineering source remains private. This repository is a project overview, not a software distribution. Public contribution and licensing arrangements have not been established.

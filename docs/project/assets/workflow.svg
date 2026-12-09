@@ -1,63 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="790" viewBox="0 0 760 790" role="img" aria-labelledby="title desc">
-<title id="title">AI-Worker conceptual workflow</title>
-<desc id="desc">A request is defined, governed by an independent core, handled through eligible execution routes, and checked by independent validation. A bounded correction loop can return work for review. This is a conceptual target, not a live capability claim.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="424" viewBox="0 0 360 347" role="img" aria-labelledby="title desc">
+<title id="title">AI-Worker target workflow</title>
+<desc id="desc">Define, plan, execute and verify. Deliver with evidence, revise within limits or stop safely. This is a conceptual target.</desc>
 <style>
-:root { color-scheme: light dark; }
-.canvas { fill: #f5f7f8; }
-.card { fill: #fff; stroke: #cbd5dc; }
-.core { fill: #243542; stroke: #243542; }
-.heading { fill: #263640; }
-.label { fill: #526575; }
-.subtle { fill: #526575; }
-.core-label { fill: #fff; }
-.core-subtle { fill: #d9e4ec; }
-.flow { stroke: #8799a6; }
-.rule { stroke: #cbd5dc; }
-@media (prefers-color-scheme: dark) {
-  .canvas { fill: #151a1e; }
-  .card { fill: #20282e; stroke: #46545e; }
-  .core { fill: #344c5c; stroke: #597386; }
-  .heading { fill: #eef3f6; }
-  .label { fill: #c2d0d9; }
-  .subtle { fill: #bac8d1; }
-  .core-label { fill: #fff; }
-  .core-subtle { fill: #e0eaf0; }
-  .flow { stroke: #9eb2c0; }
-  .rule { stroke: #46545e; }
-}
+.canvas{fill:#f6f8fa;stroke:#d0d7de}.card{fill:#fff;stroke:#c8d1d9}.core{fill:#243c4b;stroke:#243c4b}.ink{fill:#203642}.muted{fill:#465d6b}.coreInk{fill:#fff}.coreMuted{fill:#dce9f0}.line{stroke:#637c8b}
+@media (prefers-color-scheme: dark){.canvas{fill:#161e25;stroke:#394b56}.card{fill:#222d36;stroke:#465d6b}.core{fill:#35576a;stroke:#83a8bd}.ink{fill:#eef3f6}.muted{fill:#c0d0da}.coreInk{fill:#fff}.coreMuted{fill:#e2eef5}.line{stroke:#a8becb}}
 </style>
-<rect class="canvas" width="760" height="790" rx="20"/>
-<g font-family="Arial, Helvetica, sans-serif">
-  <text class="label" x="48" y="52" font-size="14" font-weight="700" letter-spacing="2">TARGET ARCHITECTURE</text>
-  <text class="heading" x="48" y="88" font-size="25" font-weight="700">From a request to a verifiable result</text>
-  <g fill="none" class="flow" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M380 208v27m-7-8 7 8 7-8"/>
-    <path d="M380 353v27m-7-8 7 8 7-8"/>
-    <path d="M380 498v27m-7-8 7 8 7-8"/>
-    <path d="M548 576h70v-433h-70m8-7-8 7 8 7" stroke-dasharray="6 7"/>
-  </g>
-  <rect class="card" x="100" y="120" width="560" height="88" rx="14" stroke-width="1.5"/>
-  <text class="label" x="128" y="148" font-size="13" font-weight="700" letter-spacing="1.3">01 / INTAKE</text>
-  <text class="heading" x="128" y="179" font-size="22" font-weight="700">Mission</text>
-  <text class="subtle" x="358" y="177" font-size="16">Goal / scope / acceptance criteria</text>
-
-  <rect class="core" x="100" y="265" width="560" height="88" rx="14" stroke-width="1.5"/>
-  <text class="core-subtle" x="128" y="293" font-size="13" font-weight="700" letter-spacing="1.3">02 / CONTROL</text>
-  <text class="core-label" x="128" y="324" font-size="22" font-weight="700">Independent core</text>
-  <text class="core-subtle" x="358" y="322" font-size="16">Policy / state / resources / evidence</text>
-
-  <rect class="card" x="100" y="410" width="560" height="88" rx="14" stroke-width="1.5"/>
-  <text class="label" x="128" y="438" font-size="13" font-weight="700" letter-spacing="1.3">03 / EXECUTION</text>
-  <text class="heading" x="128" y="469" font-size="22" font-weight="700">Eligible routes</text>
-  <text class="subtle" x="358" y="467" font-size="16">Qualified adapters / authorized tools</text>
-
-  <rect class="card" x="100" y="555" width="560" height="88" rx="14" stroke-width="1.5"/>
-  <text class="label" x="128" y="583" font-size="13" font-weight="700" letter-spacing="1.3">04 / VALIDATION</text>
-  <text class="heading" x="128" y="614" font-size="22" font-weight="700">Quality gate</text>
-  <text class="subtle" x="358" y="614" font-size="15">Independent review / tests / deliver or stop</text>
-
-  <text class="subtle" x="380" y="696" text-anchor="middle" font-size="16">Bounded correction / safe recovery</text>
-  <line class="rule" x1="48" x2="712" y1="722" y2="722" stroke-width="1.5"/>
-  <text class="label" x="48" y="754" font-size="13" font-weight="700" letter-spacing="1">AI-WORKER / CONCEPTUAL DESIGN / NOT A LIVE CAPABILITY CLAIM</text>
-</g>
-</svg>
+<rect class="canvas" x="1" y="1" width="358" height="345" rx="17"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<text class="muted" x="180" y="24" font-size="10" font-weight="700" letter-spacing="1.7">TARGET WORKFLOW</text>
+<rect class="card" x="31" y="37" width="298" height="51" rx="10"/>
+<text class="ink" x="180" y="57" font-size="16" font-weight="700">01 · Define</text>
+<text class="muted" x="180" y="75" font-size="11.5">Your goal and boundaries</text>
+<path class="line" d="M180 90v12m-4-4 4 4 4-4" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="core" x="31" y="105" width="298" height="51" rx="10"/>
+<text class="coreInk" x="180" y="125" font-size="16" font-weight="700">02 · Plan</text>
+<text class="coreMuted" x="180" y="143" font-size="11.5">Independent core and policy</text>
+<path class="line" d="M180 158v12m-4-4 4 4 4-4" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="card" x="31" y="173" width="298" height="51" rx="10"/>
+<text class="ink" x="180" y="193" font-size="16" font-weight="700">03 · Execute</text>
+<text class="muted" x="180" y="211" font-size="11.5">Eligible models, agents and tools</text>
+<path class="line" d="M180 226v12m-4-4 4 4 4-4" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="card" x="31" y="241" width="298" height="51" rx="10"/>
+<text class="ink" x="180" y="261" font-size="16" font-weight="700">04 · Verify</text>
+<text class="muted" x="180" y="279" font-size="11.5">Independent review and tests</text>
+<text class="ink" x="180" y="316" font-size="11.5" font-weight="700">Deliver with evidence, revise or stop safely.</text>
+<text class="muted" x="180" y="332" font-size="10">Conceptual design · not a live capability claim</text>
+</g></svg>
