@@ -4,25 +4,30 @@
 
 <p align="center"><strong>10 December 2026</strong> &nbsp;·&nbsp; Infrastructure development</p>
 
-This summary reports internal engineering milestones. It is not a public release or independently reproduced certification.
+This summary reports internal engineering milestones, not a public release or independently reproduced certification.
 
-<h2 align="center">Foundation milestones</h2>
+## Accepted foundations
 
-| Stage | Reported status | What this stage addresses |
+**Stage A — Secure foundation.** Internally accepted. Establishes the engineering environment and its safety and recovery requirements.
+
+**Stage B — Reference execution.** Internally accepted, with recorded conditions. Addresses the reference execution infrastructure and controls. Conditional and deferred items remain subject to their governing decisions.
+
+These milestones establish the basis for further qualification; they do not establish that the complete product is available.
+
+## Current milestone
+
+**Stage C — Model qualification.** In progress. The evaluation program targets 17 selected model and model-family candidates. Current work is directed at compatible execution routes, formal qualification evidence and independent review. These are evaluation targets, not verified production integrations.
+
+## Remaining stages
+
+| Stage | Status | Objective |
 | --- | --- | --- |
-| A | Internally accepted | Safe and recoverable engineering environment. |
-| B | Internally accepted | Reference execution infrastructure and controls. Recorded conditional and deferred items remain governed by their applicable decisions. |
-| C | In progress | Evaluation and formal qualification of models and execution routes. |
 | D | Parked | Independent routing, authorization and resource economics. Offline preparation is not operational acceptance. |
 | E | Not started | Coordinated execution, adaptive correction and controlled delivery. |
 | Supplementary checks | Pending | Applicable portability, recovery and sustained-operation requirements. |
 | Software product | Not started | Begins only after all required infrastructure and supplementary acceptance. |
 
-<h2 align="center">Current focus</h2>
-
-The expanded evaluation program targets 17 selected model and model-family candidates. Current work is directed at compatible execution routes, formal qualification evidence and independent review. These are evaluation targets, not verified production integrations.
-
-<h2 align="center">How to interpret progress</h2>
+## How to interpret progress
 
 Implementation, testing, independent review and acceptance are separate milestones. Only validated and authorized results may support release claims. Internal acceptance is not the same as a publicly reproducible test result.
 
