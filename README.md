@@ -1,52 +1,62 @@
 <h1 align="center">AI-Worker</h1>
 
-<p align="center"><strong>One task. The right AI. A result you can verify.</strong></p>
+<p align="center"><strong>AI work, built around evidence.</strong></p>
 
-<p align="center">An independent AI platform in development, designed to turn your requests into checked deliverables. Software engineering comes first.</p>
+<p align="center">An independent platform in development that aims to choose the right AI for your task, execute within your permissions and budget, and return work you can verify.</p>
 
-<p align="center"><strong>In development</strong> · Public overview · No public product release</p>
+<p align="center">Software engineering first.</p>
 
-<p align="center"><a href="docs/project/architecture.md">Architecture</a> &nbsp;·&nbsp; <a href="docs/project/status.md">Progress</a> &nbsp;·&nbsp; <a href="docs/project/roadmap.md">Roadmap</a></p>
+<p align="center"><strong>In development</strong> &nbsp;·&nbsp; Public project overview &nbsp;·&nbsp; No product release yet</p>
 
-<p align="center"><img src="docs/project/assets/workflow.svg" width="440" alt="Proposed workflow: define the task, plan with an independent core, execute using eligible AI models and tools, then independently verify or revise."></p>
+<p align="center">
+  <a href="docs/project/architecture.md">Architecture</a> &nbsp;·&nbsp;
+  <a href="docs/project/status.md">Progress</a> &nbsp;·&nbsp;
+  <a href="docs/project/roadmap.md">Roadmap</a>
+</p>
 
-<h2 align="center">Give AI a task, not just a prompt.</h2>
+<p align="center"><img src="docs/project/assets/workflow.svg" width="480" alt="Target design: a task goes to an independent core, which selects eligible local AI, cloud AI or agents and tools. Independent review determines whether to deliver, revise or stop."></p>
 
-> Fix a failing login test without changing the public API.
+<h2 align="center">From request to result</h2>
 
-In the intended workflow, AI-Worker would inspect the relevant code, choose an eligible model, propose a patch, run the necessary tests and request independent review. You would receive the proposed change, evidence of what was tested and any unresolved issues.
+<p align="center"><em>“Fix this failing login test without changing the public API.”</em></p>
 
-*Illustrative example of the target experience, not a live demo.*
+<p align="center">In the intended experience, AI-Worker would inspect the code, select an eligible execution route, propose a patch, run relevant tests and obtain independent review. You would receive the change, test evidence and any unresolved issues.</p>
 
-<h2 align="center">Why AI-Worker?</h2>
+<p align="center"><sub>Illustrative scenario, not a live demo.</sub></p>
 
-The goal is not another chat interface. The measure of success is a checked deliverable, not just a generated answer.
+---
 
-| Principle | What it is designed to mean |
-| --- | --- |
-| Model independence | Choose eligible AI models and providers without relying on one. |
-| Controlled execution | Respect permissions, data boundaries and resource limits. |
-| Cost awareness | Compare eligible routes by quality, time and total cost. |
-| Independent verification | Check the work, revise within limits or stop safely. |
+<h2 align="center">Why build a separate platform?</h2>
 
-<h2 align="center">Engineering progress</h2>
+<p align="center">Rather than replace every AI assistant, AI-Worker is designed to provide a common control layer around interchangeable models, agents and tools.</p>
 
-<p align="center"><strong>A and B accepted internally · C in progress</strong></p>
+<p align="center"><strong>Choice.</strong> Switch eligible AI routes without rebuilding the core.<br>
+<strong>Control.</strong> Keep execution within authorized scope and resources.<br>
+<strong>Economy.</strong> Balance quality, time and total cost.<br>
+<strong>Evidence.</strong> Independently check deliverables, revise within limits or stop safely.</p>
 
-| Stage | Status |
-| --- | --- |
-| A · Secure foundation | Internally accepted |
-| B · Reference execution | Internally accepted, with recorded conditions |
-| C · Model qualification | In progress |
-| D · Routing and resource economics | Parked; not accepted |
-| E · Multi-agent coordination | Not started |
+<p align="center"><a href="docs/project/architecture.md">Explore the target architecture</a></p>
 
-The evaluation program targets 17 selected model and model-family candidates, not 17 verified production integrations. Product development follows acceptance of all required infrastructure stages and supplementary checks.
+---
 
-<p align="center"><a href="docs/project/status.md">Engineering progress</a> &nbsp;·&nbsp; <a href="docs/project/roadmap.md">What's next</a></p>
+<h2 align="center">Building the foundation</h2>
 
-<h2 align="center">Follow the build</h2>
+<p align="center"><strong>A — Secure foundation</strong><br>Internally accepted</p>
 
-<p align="center">Star to bookmark the project. Watch for public milestone updates.</p>
+<p align="center"><strong>B — Reference execution</strong><br>Internally accepted, with recorded conditions</p>
 
-The engineering source remains private. This repository is a project overview, not a software distribution. Public contribution and licensing arrangements have not been established.
+<p align="center"><strong>C — Model qualification</strong><br>In progress · 17 selected model and model-family evaluation targets</p>
+
+<p align="center">D — Routing and economics: parked<br>E — Multi-agent coordination: not started</p>
+
+<p align="center">The next milestone is formal model qualification. The software product follows acceptance of all required infrastructure stages and supplementary checks.</p>
+
+<p align="center"><a href="docs/project/status.md">View engineering progress</a> &nbsp;·&nbsp; <a href="docs/project/roadmap.md">View the roadmap</a></p>
+
+---
+
+<h2 align="center">Follow the engineering journey</h2>
+
+<p align="center">Star to bookmark AI-Worker, or Watch for public milestone updates. Verified, authorized results will be shared as the project progresses.</p>
+
+<p align="center"><sub>This is a documentation-only public overview. The engineering source is private. No public installation, supported production integrations or public contribution and licensing arrangements are available yet.</sub></p>

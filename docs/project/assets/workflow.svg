@@ -1,28 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="424" viewBox="0 0 360 347" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="350" viewBox="0 0 400 292" role="img" aria-labelledby="title desc">
 <title id="title">AI-Worker target workflow</title>
-<desc id="desc">Define, plan, execute and verify. Deliver with evidence, revise within limits or stop safely. This is a conceptual target.</desc>
+<desc id="desc">The task enters an independent core that chooses eligible local AI, cloud AI or agents and tools. Results undergo independent review before delivery, bounded revision or a safe stop. This is a conceptual target.</desc>
 <style>
-.canvas{fill:#f6f8fa;stroke:#d0d7de}.card{fill:#fff;stroke:#c8d1d9}.core{fill:#243c4b;stroke:#243c4b}.ink{fill:#203642}.muted{fill:#465d6b}.coreInk{fill:#fff}.coreMuted{fill:#dce9f0}.line{stroke:#637c8b}
-@media (prefers-color-scheme: dark){.canvas{fill:#161e25;stroke:#394b56}.card{fill:#222d36;stroke:#465d6b}.core{fill:#35576a;stroke:#83a8bd}.ink{fill:#eef3f6}.muted{fill:#c0d0da}.coreInk{fill:#fff}.coreMuted{fill:#e2eef5}.line{stroke:#a8becb}}
+.bg{fill:#f6f8fa;stroke:#d2dbe1}.card{fill:#fff;stroke:#cbd6dd}.core{fill:#244554;stroke:#244554}.ink{fill:#243744}.sub{fill:#4c6574}.white{fill:#fff}.pale{fill:#dcebf2}.line{stroke:#708995}.accent{stroke:#356879}
+@media (prefers-color-scheme: dark){.bg{fill:#161f26;stroke:#40525d}.card{fill:#24323c;stroke:#526774}.core{fill:#355b70;stroke:#83a9bf}.ink{fill:#edf5f8}.sub{fill:#c0d0da}.white{fill:#fff}.pale{fill:#e2eef5}.line{stroke:#a4bfcd}.accent{stroke:#b5d8e6}}
 </style>
-<rect class="canvas" x="1" y="1" width="358" height="345" rx="17"/>
+<rect class="bg" x="1" y="1" width="398" height="290" rx="18"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
-<text class="muted" x="180" y="24" font-size="10" font-weight="700" letter-spacing="1.7">TARGET WORKFLOW</text>
-<rect class="card" x="31" y="37" width="298" height="51" rx="10"/>
-<text class="ink" x="180" y="57" font-size="16" font-weight="700">01 · Define</text>
-<text class="muted" x="180" y="75" font-size="11.5">Your goal and boundaries</text>
-<path class="line" d="M180 90v12m-4-4 4 4 4-4" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<rect class="core" x="31" y="105" width="298" height="51" rx="10"/>
-<text class="coreInk" x="180" y="125" font-size="16" font-weight="700">02 · Plan</text>
-<text class="coreMuted" x="180" y="143" font-size="11.5">Independent core and policy</text>
-<path class="line" d="M180 158v12m-4-4 4 4 4-4" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<rect class="card" x="31" y="173" width="298" height="51" rx="10"/>
-<text class="ink" x="180" y="193" font-size="16" font-weight="700">03 · Execute</text>
-<text class="muted" x="180" y="211" font-size="11.5">Eligible models, agents and tools</text>
-<path class="line" d="M180 226v12m-4-4 4 4 4-4" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<rect class="card" x="31" y="241" width="298" height="51" rx="10"/>
-<text class="ink" x="180" y="261" font-size="16" font-weight="700">04 · Verify</text>
-<text class="muted" x="180" y="279" font-size="11.5">Independent review and tests</text>
-<text class="ink" x="180" y="316" font-size="11.5" font-weight="700">Deliver with evidence, revise or stop safely.</text>
-<text class="muted" x="180" y="332" font-size="10">Conceptual design · not a live capability claim</text>
+<text class="sub" x="200" y="20" font-size="10" font-weight="700" letter-spacing="1.5">TARGET WORKFLOW</text>
+<rect class="card" x="112" y="30" width="176" height="31" rx="9"/>
+<text class="ink" x="200" y="50" font-size="14" font-weight="700">Your task</text>
+<g class="line" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M200 63v12m-4-4 4 4 4-4"/>
+<path d="M200 125v10H80v9m-4-4 4 4 4-4 M200 135v9m-4-4 4 4 4-4 M200 135h120v9m-4-4 4 4 4-4"/>
+<path d="M80 185v12h240v-12 M200 185v24m-4-4 4 4 4-4"/>
+</g>
+<rect class="core" x="62" y="78" width="276" height="45" rx="10"/>
+<text class="white" x="200" y="96" font-size="15" font-weight="700">Independent core</text>
+<text class="pale" x="200" y="113" font-size="11.5">Policy · budget · route selection</text>
+<rect class="card" x="25" y="147" width="110" height="36" rx="8"/>
+<rect class="card" x="145" y="147" width="110" height="36" rx="8"/>
+<rect class="card" x="265" y="147" width="110" height="36" rx="8"/>
+<text class="ink" x="80" y="169" font-size="13" font-weight="700">Local AI</text>
+<text class="ink" x="200" y="169" font-size="13" font-weight="700">Cloud AI</text>
+<text class="ink" x="320" y="169" font-size="12" font-weight="700">Agents &amp; tools</text>
+<rect class="card" x="62" y="212" width="276" height="43" rx="10"/>
+<g class="accent" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M88 225l8-5 8 5v10l-8 5-8-5z"/><path d="M92 230l3 3 6-7"/></g>
+<text class="ink" x="212" y="229" font-size="14" font-weight="700">Independent review</text>
+<text class="sub" x="212" y="245" font-size="11.5">Check the work and evidence</text>
+<text class="ink" x="200" y="273" font-size="11.5" font-weight="700">Deliver · Revise within limits · Stop safely</text>
+<text class="sub" x="200" y="285" font-size="9">Conceptual design — not a live capability claim</text>
 </g></svg>
